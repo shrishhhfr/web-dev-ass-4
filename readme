@@ -1,0 +1,28 @@
+# JavaScript Quiz
+
+A small browser-based quiz written in JavaScript. It asks five general knowledge and computer basics questions, gives feedback after each answer, and shows the final score.
+
+## Files
+
+- `a.html` — the page used to start the quiz.
+- `quizzzs.js` — contains the questions and quiz logic.
+
+## Run the quiz
+
+1. Keep `a.html` and the JavaScript file in the same folder.
+2. In `a.html`, make sure the script filename matches the JavaScript file. The current HTML refers to `quizz4.js`, but the provided file is named `quizzzs.js`. Change the script line to:
+
+   ```html
+   <script src="quizzzs.js" defer></script>
+   ```
+
+3. Save `a.html`, then double-click it to open it in a web browser.
+4. Answer each question in the pop-up box. Your score appears when the quiz ends.
+
+## How it works
+
+The JavaScript stores each question and its correct answer in an array. It asks the questions one at a time using browser prompts, compares answers without regard to letter case or extra spaces at the beginning or end, and displays whether each answer is correct. At the end, it displays the score out of five.
+
+## Note
+
+The quiz uses browser `prompt()` and `alert()` pop-ups, so the questions appear as pop-up boxes rather than as elements on the web page.
